@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/button0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button1"
+        android:layout_alignStart="@+id/button2"
+        android:layout_marginTop="15dp"
+        android:onClick="onClick"
+        android:text="0" />
+
+    <Button
+        android:id="@+id/button1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button4"
+        android:layout_alignStart="@+id/button7"
+        android:layout_marginTop="15dp"
+        android:onClick="onClick"
+        android:text="1" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button8"
+        android:layout_alignTop="@+id/button1"
+        android:onClick="onClick"
+        android:text="2" />
+
+    <Button
+        android:id="@+id/button3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button9"
+        android:layout_alignTop="@+id/button1"
+        android:onClick="onClick"
+        android:text="3" />
+
+    <Button
+        android:id="@+id/button4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button7"
+        android:layout_alignStart="@+id/button7"
+        android:layout_marginTop="15dp"
+        android:onClick="onClick"
+        android:text="4" />
+
+    <Button
+        android:id="@+id/button5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button8"
+        android:layout_alignTop="@+id/button4"
+        android:onClick="onClick"
+        android:text="5" />
+
+    <Button
+        android:id="@+id/button6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button9"
+        android:layout_alignTop="@+id/button4"
+        android:onClick="onClick"
+        android:text="6" />
+
+    <Button
+        android:id="@+id/button7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/textView"
+        android:layout_marginStart="4dp"
+        android:layout_marginTop="85dp"
+        android:onClick="onClick"
+        android:text="7" />
+
+    <Button
+        android:id="@+id/button8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/button7"
+        android:layout_toRightOf="@+id/button7"
+        android:onClick="onClick"
+        android:text="8" />
+
+    <Button
+        android:id="@+id/button9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/button8"
+        android:layout_toRightOf="@+id/button8"
+        android:onClick="onClick"
+        android:text="9" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="353dp"
+        android:layout_height="171dp"
+        android:textColor="#FFFFFF"
+        android:gravity="bottom|right"
+        android:text=""
+        android:textSize="50dp" />
+
+    <Button
+        android:id="@+id/button_plus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/button9"
+        android:layout_toRightOf="@+id/button9"
+        android:onClick="onClick"
+        android:text="+" />
+
+    <Button
+        android:id="@+id/button_minus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button_plus"
+        android:layout_alignTop="@+id/button1"
+        android:onClick="onClick"
+        android:text="-" />
+
+    <Button
+        android:id="@+id/button_times"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button_plus"
+        android:layout_alignTop="@+id/button4"
+        android:onClick="onClick"
+        android:text="*" />
+
+    <Button
+        android:id="@+id/button_eq"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button3"
+        android:layout_alignTop="@+id/button0"
+        android:onClick="onClick"
+        android:text="=" />
+
+    <Button
+        android:id="@+id/button_del"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button1"
+        android:layout_alignTop="@+id/button0"
+        android:onClick="onClick"
+        android:text="DEL" />
+
+    <Button
+        android:id="@+id/button_expo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignStart="@+id/button_minus"
+        android:layout_alignTop="@+id/button0"
+        android:onClick="onClick"
+        android:text="^" />
+
+    <Button
+        android:id="@+id/button_x"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button_expo"
+        android:layout_alignStart="@+id/button_eq"
+        android:layout_alignEnd="@+id/button_expo"
+        android:layout_marginTop="15dp"
+        android:onClick="onClick"
+        android:text="X" />
+
+    <Button
+        android:id="@+id/button_clear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button_expo"
+        android:layout_alignStart="@+id/button_del"
+        android:layout_alignEnd="@+id/button0"
+        android:layout_marginTop="15dp"
+        android:onClick="onClick"
+        android:text="CLEAR" />
+
+</RelativeLayout>
